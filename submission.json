@@ -1,0 +1,27 @@
+{
+  "dataset_used": "NAB_art_daily_jumpsup",
+
+  "model_hyperparameters": {
+
+    "window_size": 100,
+
+    "latent_dim": 128,
+
+    "tcn_layers": 3,
+
+    "tcn_kernel_size": 3
+  },
+
+  "thresholding_params": {
+
+    "percentile": {
+
+      "quantile": 0.99
+    },
+
+    "pot": {
+
+      "initial_quantile": 0.90
+    }
+  }
+}
